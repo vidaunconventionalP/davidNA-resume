@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=https://gitresume.co/schema/resume.schema.json
+personalInfo:
+  name: "David Nunezalba"
+  title: "Senior Product Marketing Manager"
+  email: "Dna2107060694@gmail.com"
+  phone: "(210) 706-0694"
+  location: "Remote / Utah"
+  links:
+    - label: "LinkedIn"
+      url: "https://linkedin.com/in/nunezalbadave/"
+
+sections:
+  - type: summary
+    content: |
+      Senior Product Manager and Product Marketing leader with **10+ years** driving GTM and
+      product roadmap strategy, cross-functional execution, and data-driven growth for B2B SaaS
+      platforms, including regulated compliance and safety-management software — most recently a
+      safety-compliance platform proven to **reduce workplace incidents by up to 57%** across
+      18,000+ companies. Proven track record leading agile teams, owning end-to-end product
+      lifecycle, and partnering with Finance and Product on **pricing, packaging, and tiering
+      strategy**. MBA-credentialed; skilled at aligning engineering, compliance, sales, and
+      executive stakeholders around a single product vision.
+
+  - type: experience
+    items:
+      - position: "Senior Product Marketing Manager"
+        organization: "Skyhigh Security"
+        location: "Remote / Midvale, UT"
+        startDate: "2023-01"
+        description: |
+          - Built go-to-market product marketing documentation for Skyhigh's Zero Trust-Centric CASB and DLP cloud security lines, translating user research and sales enablement feedback into positioning for enterprise security buyers
+          - Orchestrated analyst relations strategy for CASB and DLP portfolios, producing Gartner Magic Quadrant and Forrester Wave briefing decks that influenced 3+ key analyst narratives, resulting in a **15% lift in pipeline**
+          - Developed and maintained competitive battlecards and objection-handling playbooks for 5+ core CASB/DLP products, driving a **25% increase in sales content adoption** and reducing average sales cycle by 12%
+          - Presented product strategy — new development priorities, competitive positioning, website redesign — directly to senior leadership, shaping GTM direction for the cloud security portfolio
+          - Spearheaded GTM for the next-gen Data Security Posture Management (DSPM) module, driving a **25% increase in cross-sell attach rate** and reducing average data leakage incidents by 30%
+          - Built and led a PMM pod of 4 direct reports, implementing an agile "Launch Cadence" framework that reduced launch prep time by 30% and improved cross-functional alignment scores by 20%
+
+      - position: "Senior Product Marketing Manager"
+        organization: "Safesite"
+        location: "Remote / Keaau, HI"
+        startDate: "2021-01"
+        endDate: "2023-01"
+        description: |
+          - Owned product marketing strategy for a digital EHS/safety-compliance SaaS platform replacing manual OSHA 300 logging and inspections; launched SafeSite 2.0, driving a **35% ARR increase ($2.5M → $3.3M)** within 12 months
+          - Partnered with C-Suite and Product on pricing tiers and packaging for the Enterprise segment, resulting in a **20% uplift in ACV** and 15% improvement in gross margin
+          - Hired and managed 2 Associate Product Marketing Managers, running weekly sprint reviews that drove 2 internal promotions and a 25% increase in team output
+          - Executed a deep-dive ICP analysis across 50+ enterprise accounts, identifying "Mid-Market Fintech" as white space — reduced CAC by 22% and improved win rates from 30% to 45%
+          - Led cross-functional migration of 150+ users from HubSpot to Salesforce, achieving 98% data accuracy and reducing sales admin time by 5 hours/rep/week
+          - Orchestrated end-to-end GTM strategy for 4 major B2B launches within 6 months, accelerating time-to-market by 20% and generating **$1.2M in new pipeline**
+          - Redesigned onboarding flows and field-user collateral for compliance modules, increasing feature adoption from 35% to 70% and reducing churn 15% among field-based accounts
+
+      - position: "Product Marketing Manager"
+        organization: "FamilySearch.org (MMD / RootsTech)"
+        location: "Remote / Salt Lake City, UT"
+        startDate: "2018-01"
+        endDate: "2021-01"
+        description: |
+          - Built, managed, and mentored a 3-person Associate Product Manager team, driving a 20% increase in feature adoption; 2 of 3 promoted
+          - Owned the full product lifecycle for genealogical search products, improving UI/UX flow through structured agile retrospectives
+          - Scaled MMD and RootsTech marketing channels (SEO, PPC, email, sponsorships), contributing to a **19% sales increase** over two years
+          - Led execution for 8 B2B product launches as primary liaison between engineering, product, and marketing VP, lifting GTM efficiency 12%
+          - Ran pricing experimentation via cohort analysis, leading to a 25% price adjustment that increased RootsTech annual subscriptions
+          - Facilitated a 9-engineer agile team through backlog prioritization and a data-warehousing initiative on AWS
+
+      - position: "Product Marketing Manager"
+        organization: "Fishington Studios Inc. (iOS Apps)"
+        location: "Remote / Logan, UT"
+        startDate: "2011-01"
+        endDate: "2018-01"
+        description: |
+          - Led concept-to-launch development of a commercial productivity app suite; flagship product surpassed **2M users**
+          - Increased repeat downloads 15% by closing Google Analytics product gaps and optimizing SEO/SEM strategy
+          - Improved margins ~2 points within 6 months through market research and SQL-based audits
+          - Grew social following to 150K+ followers in 90 days via email and social campaigns
+          - Directed product roadmap and led front-end localization into 32 languages
+
+      - position: "Associate Product Manager Intern"
+        organization: "Google"
+        location: "Mountain View, CA"
+        startDate: "2010-01"
+        endDate: "2011-01"
+        description: |
+          - Completed Google's competitive, cohort-based APM program — Agile methodology, wireframing/prototyping, data-driven A/B and usability testing
+
+  - type: generic
+    title: "Early Career — IT & Sales Leadership"
+    items:
+      - title: "Sales Representative"
+        subtitle: "APX (Vivint) — Provo, UT"
+        startDate: "2008"
+        endDate: "2010"
+        description: Built a sales team from the ground up and grew sales 78% in 9 months; hired and trained 60+ reps.
+      - title: "Technical Support Engineer"
+        subtitle: "Brigham Young University — Provo, UT"
+        startDate: "2006"
+        endDate: "2008"
+        description: Delivered Level II IT support and administered Active Directory, SAML/LDAP, and endpoint security for a large university network.
+
+  - type: skills
+    items:
+      - category: "Product & Strategy"
+        items: ["Product Roadmap Strategy", "Pricing, Packaging & Tiering", "Business Case Development", "Generative AI for Insight Generation", "Go-To-Market Strategy"]
+      - category: "Leadership & Process"
+        items: ["Cross-Functional Team Leadership", "Agile/Scrum", "Backlog Prioritization", "Stakeholder Management"]
+      - category: "Analytics & Compliance"
+        items: ["Pricing Experimentation & Cohort Analysis", "Competitive & Market Research", "AI-Driven Market Analysis", "Compliance-Driven Product Dev (OSHA, HIPAA-adjacent)"]
+      - category: "Tools"
+        items: ["Jira", "Trello", "Asana", "Tableau", "SQL", "Python", "Figma", "Salesforce", "HubSpot", "PowerBI", "Gainsight", "AWS", "iOS", "React"]
+
+  - type: education
+    items:
+      - institution: "University of Phoenix"
+        degree: "MBA"
+        startDate: "2023-01"
+        endDate: "2024-01"
+      - institution: "Brigham Young University"
+        degree: "B.S. Business Management"
+        startDate: "2011-01"
+        endDate: "2013-01"
+      - institution: "Brigham Young University"
+        degree: "A.S. Information Technology"
+
+  - type: generic
+    title: "Certifications"
+    items:
+      - title: "Certified Product Marketing Manager (CPMM)"
+      - title: "Scrum Product Owner"
+      - title: "UI/UX Design Certificate"
+      - title: "Apple ACMT"
+      - title: "Microsoft 365 Certified"
+
+  - type: list
+    title: "Languages"
+    items:
+      - "English — Native/Fluent"
+      - "Spanish — Native/Fluent"
+      - "French — Conversational"
